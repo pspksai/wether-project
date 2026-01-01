@@ -1,0 +1,80 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Center the weather app */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Background image (Mist) */
+#weather-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+
+    background-image: url("https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Weather app box */
+.app {
+    width: 320px;
+    padding: 20px;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+/* Search section */
+.search {
+    margin: 15px 0;
+}
+
+.search input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+.search button {
+    width: 100%;
+    padding: 10px;
+
+    border-radius: 8px;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Weather text */
+.weather-info h2 {
+    margin-top: 10px;
+    font-size: 24px;
+}
+
+.weather-info p {
+    margin-top: 5px;
+    font-size: 18px;
+}
